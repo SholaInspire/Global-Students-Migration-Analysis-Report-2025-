@@ -1,0 +1,1 @@
+The purpose of this report is to analyze global student migration patterns in 2025 using a data-driven dashboard. The analysis focuses on understanding student mobility trends, scholarship distribution, academic performance, placement outcomes, salary prospects, and language proficiency requirements across destination countries.
