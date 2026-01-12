@@ -1,0 +1,159 @@
+Summary
+This report presents a comprehensive analysis of global student migration patterns for the year 2025, based on a dataset of 5,000 international students. The analysis integrates academic performance, scholarship 
+accessibility, employment outcomes, salary distributions, visa pathways, and language proficiency requirements across major destination countries.
+
+Key findings indicate that:
+
+Over 51.54% of students successfully secured scholarships.
+The United Kingdom (UK) leads in total starting salary value ($24.50 million).
+STEM-related disciplines dominate placement outcomes.
+Global employers such as Microsoft, Amazon, Google, and Apple remain the most prominent recruiters.
+Language proficiency testing (IELTS, PTE, TOEFL, Duolingo) remains a decisive factor in student mobility.
+Introduction
+Objective of the Project
+The primary objective of this analysis is to:
+
+Examine global student migration trends by destination country
+Evaluate scholarship success rates and academic performance outcomes
+Analyze post-study placement outcomes and starting salary distributions
+Identify key countries, institutions, and factors influencing student migration decisions
+Problem Being Addressed
+International students face complex decisions regarding study destinations, funding opportunities, career prospects, and visa pathways. This analysis addresses the lack of consolidated insight by providing a 
+comprehensive overview of migration outcomes, enabling stakeholders to make informed academic, financial, and policy-related decisions.
+
+Data Overview and Methodology
+Dataset Description
+Total records: 5,000 students
+Geographical coverage: UK, USA, Canada, Germany, Ireland, Russia, UAE, Finland, South Africa, India
+Academic levels: Undergraduate and Postgraduate
+Analytical Approach
+The analysis was conducted using:
+
+Aggregated counts
+Percentage-based evaluation
+Comparative country-level ranking
+Field-of-study cross-tabulation
+Salary summation and employer distribution analysis
+
+Story of Data
+
+Data Source
+The dataset was sourced from a global student migration and academic outcomes database, combining records from universities, scholarship bodies, visa authorities, and placement agencies.
+
+Data Structure
+Each row represents an individual student record, while columns capture attributes such as:
+Country of study and origin
+Scholarship status
+Academic grades
+Placement outcome and employer
+Visa category
+Starting salary
+Language test participation and results
+
+Key Variables and Significance
+Scholarship Status: Indicates financial accessibility and success rate
+Grades: Measures academic performance outcomes
+Placement Company: Reflects employability and market relevance
+Starting Salary: Represents economic return on education
+Language Test Scores: Highlights entry and compliance requirements
+
+Data Limitations
+Salary figures represent aggregated starting salaries rather than individual income
+Some records contain “N/A” placements, indicating incomplete employer reporting
+Language test participation varies by country, which may influence comparability
+
+Pre-Analysis
+Independent Variables:
+
+1 origin country
+2 destination country
+3 destination city
+4 university name
+5 course name
+6 field of study
+7 placement country
+8 placement company
+
+Dependent Variables:
+1 year of enrollment
+2 scholarship received
+3 enrollment reason
+4 graduation year
+5 placement status
+6 starting salary usd
+7 gpa or score
+8 visa status
+9 post graduation visa
+10 language proficiency test
+11 test score
+12 Grades
+13 Test Grade
+
+In-Analysis
+
+Scholarship Distribution by Country
+Russia recorded 272 scholarship recipients, followed closely by Germany (267) and Canada (267)
+Ireland showed a notably high scholarship success rate with 294 recipients, indicating strong funding availability
+Academic Performance (Post-Graduation Grades)
+Students with Good grades dominate across visa pathways, with counts exceeding 400 in some categories
+Poor grade outcomes remain lower, averaging between 254 and 289, suggesting generally positive academic performance
+
+Placement Outcomes
+The top placement outcome category is N/A (2,491 students), indicating ongoing placements or incomplete records
+Among confirmed employers:
+Microsoft: 220 placements
+Amazon: 212 placements
+Google: 203 placements
+Apple: 195 placements
+
+Placement by Field of Study
+Computer Science and Engineering fields show the highest placement counts, exceeding 330 placements
+Arts and Business fields show balanced but slightly lower placement outcomes
+
+Starting Salary by Country
+The UK offers the highest aggregate starting salary at $24.49 million
+Russia follows with $23.52 million, while UAE and India exceed $22.6 million each
+Germany and Finland record comparatively lower totals, below $21.6 million
+
+Language Test Requirements
+Germany, UAE, and the UK lead in language test participation
+IELTS and PTE are the most common tests
+Canada records the highest Good language score count (176), indicating strong language preparedness
+
+Post-Analysis
+
+Insights
+Scholarship availability directly influences student destination choice.
+Higher salaries and employment prospects significantly attract international students.
+Strong post-study work visas enhance long-term migration outcomes.
+Countries with flexible language policies still benefit from strong student inflows.
+
+Future Trends and Projections
+Migration will increasingly favor countries with high salary-to-cost ratios.
+Demand for AI, Data Science, Engineering, and Healthcare programs will intensify.
+Universities with integrated career pipelines will outperform peers.
+Language testing may evolve toward adaptive digital assessments.
+
+Strategic Recommendations
+For Students
+Target destinations offering strong scholarship-to-placement pipelines.
+Prioritize STEM programs with employer alignment.
+For Universities
+Expand corporate partnerships and internship pathways.
+Improve post-study employability tracking.
+For Policymakers
+Enhance scholarship funding tied to skill-shortage sectors.
+Simplify post-study visa transitions.
+For Recruiters
+Leverage international graduates to fill technical skill gaps.
+
+Conclusion
+The Global Student Migration Dashboard for 2025 provides robust evidence that international education outcomes are increasingly shaped by employability, financial return, and policy alignment. With over 5,000 
+students analyzed, the findings confirm that countries offering a balance of scholarships, strong academic ecosystems, and favorable employment outcomes will remain dominant destinations in the global education 
+market.
+
+References & Appendices
+Dataset Source: Kaggle
+Institution: Vephla University.
+Visualization Tool: Excel, Pivot Table, Pivot Charts.
+Analyst: Oluwanisola Odunyemi
